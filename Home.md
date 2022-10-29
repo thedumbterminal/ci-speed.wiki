@@ -17,7 +17,10 @@ Some screenshots to show CI-Speed in action...
 ## View detail on every individual test
 ![Screenshot 2022-10-27 at 16 56 43](https://user-images.githubusercontent.com/5052370/198339989-aa10e25c-c989-46b7-ac2a-1c6ffe682fa1.png)
 
-## See reasons for tests being skipped and errors
+## See reason for test errors
+![Screenshot 2022-10-29 at 11 49 10](https://user-images.githubusercontent.com/5052370/198827259-4abf2259-fdf2-4790-8991-5ba8340b2097.png)
+
+## See reasons for tests being skipped
 ![Screenshot 2022-10-27 at 16 56 52](https://user-images.githubusercontent.com/5052370/198339995-7ca3019c-afb4-4ca4-be70-b29d9c0ac8c0.png)
 
 ## Full Swagger documented REST API
