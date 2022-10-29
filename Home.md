@@ -11,13 +11,13 @@ Some screenshots to show CI-Speed in action...
 ## Analyse a project's build results
 ![Screenshot 2022-10-27 at 16 56 09](https://user-images.githubusercontent.com/5052370/198339981-0060322d-19e0-4be3-a194-67714f9fcd7d.png)
 
-## Analyse a projects test failures and skipped tests
+## Analyse a project's test durations, failures and skipped tests
 ![Screenshot 2022-10-27 at 16 56 19](https://user-images.githubusercontent.com/5052370/198339984-8e730986-ee03-466e-92c2-2ea992c5d1d3.png)
 
 ## View detail on every individual test
 ![Screenshot 2022-10-27 at 16 56 43](https://user-images.githubusercontent.com/5052370/198339989-aa10e25c-c989-46b7-ac2a-1c6ffe682fa1.png)
 
-## See reasons for tests being skipped
+## See reasons for tests being skipped and errors
 ![Screenshot 2022-10-27 at 16 56 52](https://user-images.githubusercontent.com/5052370/198339995-7ca3019c-afb4-4ca4-be70-b29d9c0ac8c0.png)
 
 ## Full Swagger documented REST API
