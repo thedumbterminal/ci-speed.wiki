@@ -2,7 +2,11 @@
 
 Please make sure you have generated an API key from the UI before attempting to upload test results.
 
-The test results can be uploaded via a HTTP POST request to the CI-Speed server. The example below uses Curl:
+The test results can be uploaded via a HTTP POST request to the CI-Speed server.
+
+The API provides the specification: https://ci-speed.herokuapp.com/doc
+
+The example below uses Curl:
 
 ```
 HOST=https://ci-speed.herokuapp.com
