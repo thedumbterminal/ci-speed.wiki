@@ -2,6 +2,14 @@
 
 Please make sure you have generated an API key from the UI before attempting to upload test results.
 
+### Via GitHub Actions
+
+Please see our GitHub Action docs for full information:
+
+https://github.com/marketplace/actions/ci-speed
+
+### Manually
+
 The test results can be uploaded via a HTTP POST request to the CI-Speed server.
 
 The API provides the specification: https://ci-speed.herokuapp.com/doc
@@ -26,9 +34,8 @@ curl --fail -X "POST" \
   -F "commit_sha=${COMMIT}"
 ```
 
-### Build reference
+#### Build reference
 The build reference specified allows you to upload several test results for a single build, useful if you have multiple test processes set up in your CI.
 
-### Commit reference
+#### Commit reference
 This is optional, it allows you to link results in the UI to a particular code commit.
-
